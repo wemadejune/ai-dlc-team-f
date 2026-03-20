@@ -316,3 +316,7 @@ logs/
 *.swp
 .cache/
 .temp/
+
+# Uploads
+table-order-api/uploads/*
+!table-order-api/uploads/.gitkeep

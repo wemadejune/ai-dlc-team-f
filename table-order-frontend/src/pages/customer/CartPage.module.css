@@ -1,0 +1,16 @@
+.container { padding: 1rem; padding-bottom: 5rem; }
+.empty { display: flex; justify-content: center; align-items: center; min-height: 60vh; color: #999; }
+.title { font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem; }
+.list { display: flex; flex-direction: column; gap: 0.75rem; }
+.item { border: 1px solid #eee; border-radius: 8px; padding: 0.75rem; }
+.itemInfo { display: flex; justify-content: space-between; margin-bottom: 0.5rem; }
+.name { font-weight: 600; }
+.price { font-weight: 700; color: #2563eb; }
+.controls { display: flex; align-items: center; gap: 0.5rem; }
+.qtyBtn { width: 44px; height: 44px; border: 1px solid #ddd; border-radius: 8px; background: #fff; font-size: 1.25rem; cursor: pointer; }
+.qty { min-width: 2rem; text-align: center; font-weight: 600; }
+.removeBtn { margin-left: auto; padding: 0.5rem 0.75rem; border: 1px solid #dc2626; color: #dc2626; border-radius: 8px; background: #fff; min-height: 44px; cursor: pointer; }
+.footer { position: fixed; bottom: 60px; left: 0; right: 0; background: #fff; border-top: 1px solid #eee; padding: 1rem; display: flex; align-items: center; gap: 0.75rem; }
+.clearBtn { padding: 0.5rem 0.75rem; border: 1px solid #999; border-radius: 8px; background: #fff; min-height: 44px; cursor: pointer; }
+.total { flex: 1; font-weight: 700; font-size: 1.125rem; text-align: right; }
+.orderBtn { padding: 0.75rem 1.5rem; background: #2563eb; color: #fff; border: none; border-radius: 8px; font-size: 1rem; font-weight: 600; min-height: 44px; cursor: pointer; }

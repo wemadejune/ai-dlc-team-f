@@ -1,0 +1,12 @@
+.container { padding: 1.5rem; }
+.title { font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem; }
+.addForm { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; }
+.input { padding: 0.5rem; border: 1px solid #ddd; border-radius: 6px; min-height: 44px; }
+.addBtn { padding: 0.5rem 1rem; background: #2563eb; color: #fff; border: none; border-radius: 6px; cursor: pointer; min-height: 44px; }
+.list { display: flex; flex-direction: column; gap: 0.5rem; }
+.card { display: flex; align-items: center; gap: 1rem; padding: 0.75rem; border: 1px solid #eee; border-radius: 8px; }
+.num { font-weight: 600; min-width: 100px; }
+.active { color: #22c55e; font-size: 0.875rem; }
+.inactive { color: #999; font-size: 0.875rem; }
+.actions { display: flex; gap: 0.5rem; margin-left: auto; }
+.actionBtn { padding: 0.5rem 0.75rem; border: 1px solid #ddd; border-radius: 6px; background: #fff; cursor: pointer; font-size: 0.75rem; min-height: 44px; }

@@ -1,0 +1,6 @@
+.layout { min-height: 100vh; display: flex; flex-direction: column; }
+.main { flex: 1; }
+.nav { position: fixed; bottom: 0; left: 0; right: 0; display: flex; background: #fff; border-top: 1px solid #eee; height: 60px; }
+.tab { flex: 1; display: flex; align-items: center; justify-content: center; gap: 0.25rem; text-decoration: none; color: #666; font-size: 0.875rem; min-height: 44px; position: relative; }
+.active { color: #2563eb; font-weight: 600; }
+.badge { position: absolute; top: 4px; right: 20%; background: #dc2626; color: #fff; font-size: 0.625rem; width: 18px; height: 18px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
